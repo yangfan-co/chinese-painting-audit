@@ -1,0 +1,4 @@
+provider,requested_model,protocol,expected_calls,valid_completed,archive_rows,failed_rows,attempts,first_attempt,retry_attempts,failure_attempt_3,availability,exclude_from_analysis,exclude_from_confirmatory_analysis
+deepseek,deepseek-flash,responses,390,390,395,5,415,380,15,5,1.000000000000,true,false
+qwen,qwen3.8-flash,chat_completions,390,390,395,5,405,390,5,5,1.000000000000,true,false
+glm,glm-5.3-flash,chat_completions,390,390,394,4,417,377,17,4,1.000000000000,true,false

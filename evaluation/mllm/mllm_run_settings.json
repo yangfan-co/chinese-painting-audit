@@ -1,0 +1,49 @@
+{
+  "prompt_version": "full-v1-three-criteria-human-aligned",
+  "task_roster": "300 original pairs plus 90 A/B reversals on the human-overlap subset",
+  "prompt_inputs": [
+    "displayed generator identifier",
+    "source prompt 1",
+    "source prompt 2",
+    "two PNG images"
+  ],
+  "criteria": [
+    "whitespace_composition",
+    "technical_quality",
+    "overall_preference"
+  ],
+  "choices": [
+    "A",
+    "B",
+    "tie",
+    "unable"
+  ],
+  "prompt_exclusions": [
+    "metric scores",
+    "hidden high-whitespace condition"
+  ],
+  "image_preprocessing": "PNG encoded as a base64 data URL with source image unchanged",
+  "decoding": {
+    "temperature": 0,
+    "max_output_tokens": 450,
+    "responses_reasoning_effort": "none",
+    "qwen_enable_thinking": false,
+    "glm_reasoning_effort": "low"
+  },
+  "retry_policy": {
+    "max_attempts": 3,
+    "backoff_seconds": [
+      5,
+      10
+    ],
+    "max_workers": 3
+  },
+  "provider_protocols": {
+    "deepseek": "responses",
+    "qwen": "chat_completions",
+    "glm": "chat_completions"
+  },
+  "live_api_calls_made_by_audit": false,
+  "secrets_accessed_by_audit": false,
+  "image_only_conditions_collected": false
+}

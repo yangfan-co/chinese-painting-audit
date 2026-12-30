@@ -1,0 +1,158 @@
+{
+  "source": "revision_03 current source inputs",
+  "python": "3.14.7",
+  "input_sha256": {
+    "analysis\\paper_data_return\\data\\qc_joined.csv": "c6ecc5c334dd945f3d9265823948b54f344bbb9e17c84e24f573063cbd7fec75",
+    "analysis\\paper_data_return\\data\\scores_corpus.csv": "5a9570161058b64f12af55166ec59b511c38acbe4a5c9a9e3a699634a3de1360",
+    "analysis\\paper_data_return\\data\\scores_laion_aes.csv": "c92dfb0fdef36b29ca3b9973000d6aa77b7808bfc7f2a33e6f464d398b817b4e",
+    "analysis\\paper_data_return\\data\\prompts_full.csv": "ff97b825465b21cb61c9864870a3b3d232ea4ab648d61ffcf82019b8b00f0345",
+    "analysis\\paper_data_return\\evaluation\\mllm_whitespace_tasks.csv": "d493637e6ae41c8dc6b3dbec78cd392fd309ef92039e79c4fd0024205f456425",
+    "analysis\\spic_submission\\revision_03\\audit\\panel\\responses.csv": "b74d466f991823313b420bc52575d68274d91e94efae00a3633c57c24c8493ff"
+  },
+  "held_seed_transfer": {
+    "fold_count": 36,
+    "baseline_concordant": 31,
+    "baseline_discordant": 5,
+    "by_order": [
+      {
+        "order": 0,
+        "all_folds": 36,
+        "baseline_concordant_folds": 31,
+        "reversals_eps_025": 5,
+        "reversals_eps_050": 8,
+        "reversals_eps_100": 13
+      },
+      {
+        "order": 1,
+        "all_folds": 36,
+        "baseline_concordant_folds": 31,
+        "reversals_eps_025": 1,
+        "reversals_eps_050": 5,
+        "reversals_eps_100": 6
+      },
+      {
+        "order": 2,
+        "all_folds": 36,
+        "baseline_concordant_folds": 31,
+        "reversals_eps_025": 0,
+        "reversals_eps_050": 1,
+        "reversals_eps_100": 1
+      },
+      {
+        "order": 3,
+        "all_folds": 36,
+        "baseline_concordant_folds": 31,
+        "reversals_eps_025": 0,
+        "reversals_eps_050": 0,
+        "reversals_eps_100": 0
+      }
+    ]
+  },
+  "paired_panel_contrasts": [
+    {
+      "criterion": "quality",
+      "metric": "musiq",
+      "pairs": 90,
+      "usable_responses": 450,
+      "source_clusters": 30,
+      "metric_accuracy": 0.6211111111111111,
+      "always_low_accuracy": 0.8077777777777778,
+      "paired_difference_vs_always_low": -0.18666666666666668,
+      "ci_low": -0.2688888888888889,
+      "ci_high": -0.10666666666666667,
+      "bootstrap_draws": 5000
+    },
+    {
+      "criterion": "quality",
+      "metric": "liqe",
+      "pairs": 90,
+      "usable_responses": 450,
+      "source_clusters": 30,
+      "metric_accuracy": 0.6322222222222222,
+      "always_low_accuracy": 0.8077777777777778,
+      "paired_difference_vs_always_low": -0.17555555555555555,
+      "ci_low": -0.24,
+      "ci_high": -0.11333333333333333,
+      "bootstrap_draws": 5000
+    },
+    {
+      "criterion": "quality",
+      "metric": "clipscore",
+      "pairs": 90,
+      "usable_responses": 450,
+      "source_clusters": 30,
+      "metric_accuracy": 0.37222222222222223,
+      "always_low_accuracy": 0.8077777777777778,
+      "paired_difference_vs_always_low": -0.43555555555555553,
+      "ci_low": -0.5377777777777778,
+      "ci_high": -0.33772222222222303,
+      "bootstrap_draws": 5000
+    },
+    {
+      "criterion": "quality",
+      "metric": "laion_aes",
+      "pairs": 90,
+      "usable_responses": 450,
+      "source_clusters": 30,
+      "metric_accuracy": 0.48333333333333334,
+      "always_low_accuracy": 0.8077777777777778,
+      "paired_difference_vs_always_low": -0.3244444444444444,
+      "ci_low": -0.4222222222222222,
+      "ci_high": -0.2288888888888889,
+      "bootstrap_draws": 5000
+    },
+    {
+      "criterion": "preference",
+      "metric": "musiq",
+      "pairs": 90,
+      "usable_responses": 450,
+      "source_clusters": 30,
+      "metric_accuracy": 0.5333333333333333,
+      "always_low_accuracy": 0.6511111111111111,
+      "paired_difference_vs_always_low": -0.11777777777777777,
+      "ci_low": -0.18666666666666668,
+      "ci_high": -0.05333333333333334,
+      "bootstrap_draws": 5000
+    },
+    {
+      "criterion": "preference",
+      "metric": "liqe",
+      "pairs": 90,
+      "usable_responses": 450,
+      "source_clusters": 30,
+      "metric_accuracy": 0.5488888888888889,
+      "always_low_accuracy": 0.6511111111111111,
+      "paired_difference_vs_always_low": -0.10222222222222223,
+      "ci_low": -0.16444444444444445,
+      "ci_high": -0.044444444444444446,
+      "bootstrap_draws": 5000
+    },
+    {
+      "criterion": "preference",
+      "metric": "clipscore",
+      "pairs": 90,
+      "usable_responses": 450,
+      "source_clusters": 30,
+      "metric_accuracy": 0.46444444444444444,
+      "always_low_accuracy": 0.6511111111111111,
+      "paired_difference_vs_always_low": -0.18666666666666668,
+      "ci_low": -0.2644444444444444,
+      "ci_high": -0.10888888888888888,
+      "bootstrap_draws": 5000
+    },
+    {
+      "criterion": "preference",
+      "metric": "laion_aes",
+      "pairs": 90,
+      "usable_responses": 450,
+      "source_clusters": 30,
+      "metric_accuracy": 0.4955555555555556,
+      "always_low_accuracy": 0.6511111111111111,
+      "paired_difference_vs_always_low": -0.15555555555555556,
+      "ci_low": -0.22666666666666666,
+      "ci_high": -0.08666666666666667,
+      "bootstrap_draws": 5000
+    }
+  ],
+  "interpretation": "descriptive cluster-paired checks; no additional significance claim"
+}

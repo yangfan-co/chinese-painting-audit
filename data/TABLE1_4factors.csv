@@ -1,0 +1,5 @@
+Factor,MUSIQ,LIQE,CLIPScore,LAION-Aes
+genre,0.253,0.233,-0.092,-0.014
+relation,-0.006,-0.046,0.055,0.046
+subject,-0.018,0.465,-0.52,-0.218
+whitespace,-0.316,-0.134,0.253,0.004

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the accompanying manuscript."
+title: "When Do Balanced Prompts Preserve Model Rankings? A Metric Audit of Generated Chinese-Style Paintings"
+authors:
+  - family-names: Yang
+    given-names: Fan
+  - family-names: Qin
+    given-names: Ziheng
+  - family-names: Yuan
+    given-names: Min
+year: 2026
+repository-code: "https://github.com/yangfan-co/chinese-painting-audit"
+license: "Apache-2.0"

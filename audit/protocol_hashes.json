@@ -1,0 +1,38 @@
+{
+  "protocol": "Prompt-Distribution Ranking Stability Audit",
+  "protocol_short_name": "PDRS-Audit",
+  "source_files": [
+    "derived/balance.csv",
+    "derived/joint.csv",
+    "derived/held_seeds.csv"
+  ],
+  "source_sha256": {
+    "derived/balance.csv": "6fefe7ec638ab83634a2937efa8d554707aab96279dd41cb2dc39ae03e913c05",
+    "derived/joint.csv": "bafe4060194ef426c206b566c9e20c9acca0aacc63c3275ba1fad8a33e67e637",
+    "derived/held_seeds.csv": "8d6768c6900059ed7a9af4cbd7735ef8f8c81861fcf709664221e514cab503ad"
+  },
+  "archived_metrics": [
+    "musiq",
+    "liqe",
+    "clipscore",
+    "laion_aes"
+  ],
+  "archived_comparisons": 12,
+  "orders": [
+    1,
+    2,
+    3
+  ],
+  "budgets": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "one_way_budget_050_reversible_leads": 5,
+  "one_way_budget_050_stable_leads": 7,
+  "joint_order_1_budget_050_individual_reversals": 5,
+  "joint_order_1_budget_050_jointly_reversible_subset_size": 4,
+  "joint_order_1_budget_050_slack": 0.3396545232177018,
+  "held_seed_aligned_folds": 31,
+  "held_seed_aligned_folds_reversed_at_050": 5
+}

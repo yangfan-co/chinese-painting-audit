@@ -1,0 +1,10 @@
+provider,criterion,n,consistent,matches
+deepseek,whitespace_composition,90,0.955555555556,86
+deepseek,technical_quality,90,0.777777777778,70
+deepseek,overall_preference,90,0.733333333333,66
+qwen,whitespace_composition,90,0.922222222222,83
+qwen,technical_quality,90,0.711111111111,64
+qwen,overall_preference,90,0.633333333333,57
+glm,whitespace_composition,90,0.933333333333,84
+glm,technical_quality,90,0.611111111111,55
+glm,overall_preference,90,0.744444444444,67
