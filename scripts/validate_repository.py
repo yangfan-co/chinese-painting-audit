@@ -11,6 +11,18 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 
+REQUIRED_FILES = [
+    'README.md',
+    'CITATION.cff',
+    'DATA_LICENSE.md',
+    'LICENSE',
+    'assets/protocol_overview.png',
+    'assets/fig_experimental_design.png',
+    'assets/fig_balance_sensitivity.png',
+    'assets/fig_field_responses.png',
+    'assets/fig_composition_effects.png',
+]
+
 EXPECTED_ROWS = {
     'data/prompts_full.csv': 1875,
     'data/prompts_en.csv': 300,
@@ -52,6 +64,10 @@ def sha256(path: Path) -> str:
             h.update(chunk)
     return h.hexdigest()
 
+
+for rel in REQUIRED_FILES:
+    if not (ROOT / rel).exists():
+        fail(f'missing required file {rel}')
 
 for rel, expected in EXPECTED_ROWS.items():
     path = ROOT / rel
