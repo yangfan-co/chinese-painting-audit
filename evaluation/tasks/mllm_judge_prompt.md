@@ -15,7 +15,7 @@ from the images. Return valid JSON only, matching the requested schema.
 
 ## User message
 
-Generator shown to the human raters: `{generator}`
+Generator identifier shown to the model: `{generator}`
 
 Prompt 1 in the source pair: `{prompt_A}`
 
